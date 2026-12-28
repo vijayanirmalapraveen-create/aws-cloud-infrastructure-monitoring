@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+*.log
+*.backup
+.env
+.aws/
+monitor
+backups/
+daily-reports/
+restored-reports/
+project-backups/
+security-backups/
+*.txt
