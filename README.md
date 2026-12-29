@@ -36,6 +36,38 @@ A Python-based cloud infrastructure monitoring project deployed on an Amazon EC2
 ## Deployment
 The monitoring scripts run on an Amazon Linux 2023 EC2 instance. AWS CLI and an EC2 IAM role are used for secure S3 access.
 
+## Setup Instructions
+
+1. Launch an Amazon Linux 2023 EC2 instance.
+2. Install Python, Git and Nginx.
+3. Configure an IAM role with the required S3 permissions.
+4. Install the Python dependencies:
+
+   pip install psutil requests
+
+5. Run the monitoring application:
+
+   python full_monitor.py
+
+6. Configure Cron to execute monitoring scripts automatically.
+7. Use AWS CLI to upload monitoring reports to Amazon S3.
+
+## Monitoring Workflow
+
+- Python scripts collect CPU, RAM and disk usage.
+- Nginx service status is checked automatically.
+- Website availability is verified using HTTP requests.
+- Cron schedules monitoring scripts every five minutes.
+- Monitoring logs and reports are generated.
+- Backup scripts synchronize project reports with Amazon S3.
+
+## Project Limitations
+
+- Threshold-based alerts are currently recorded locally.
+- Email and SMS alert delivery is not implemented.
+- Memory and disk monitoring are performed using Python psutil.
+- CloudWatch metrics were queried, but automated CloudWatch alarms were not configured.
+
 ## Project Screenshots
 
 ### EC2 Infrastructure Monitoring
