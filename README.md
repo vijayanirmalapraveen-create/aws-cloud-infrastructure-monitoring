@@ -36,6 +36,17 @@ A Python-based cloud infrastructure monitoring project deployed on an Amazon EC2
 ## Deployment
 The monitoring scripts run on an Amazon Linux 2023 EC2 instance. AWS CLI and an EC2 IAM role are used for secure S3 access.
 
+## Project Screenshots
+
+### EC2 Infrastructure Monitoring
+![EC2 Monitoring Output](screenshots/ec2-monitoring-output.png)
+
+### Amazon S3 Backup Storage
+![S3 Backup Storage](screenshots/s3-backup-storage.png)
+
+## Architecture
+See [ARCHITECTURE.md](ARCHITECTURE.md) for the project architecture diagram.
+
 ## Author
 Vijaya Nirmala D P
 GitHub: https://github.com/vijayanirmalapraveen-create
